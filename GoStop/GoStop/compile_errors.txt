@@ -1,0 +1,15 @@
+GameEngine.swift:196:14: warning: immutable value 'index' was never used; consider replacing with '_' or removing it
+194 |         // 3. Check Shaking Potential (3 of a kind)
+195 |         // For MVP, we'll just flag it. Implementation of Shake action needed later.
+196 |         for (index, player) in gameState.players.enumerated() {
+    |              `- warning: immutable value 'index' was never used; consider replacing with '_' or removing it
+197 |             let handGroups = Dictionary(grouping: player.handCards, by: { $0.month })
+198 |             for (_, cards) in handGroups {
+
+GameEngine.swift:376:25: warning: variable 'isDadak' was written to, but never read
+374 |                     // Dadak: Table has 2. Play 1. Draw 1. (Total 4). Captures ALL 4. Special Event.
+375 |                     
+376 |                     var isDadak = false
+    |                         `- warning: variable 'isDadak' was written to, but never read
+377 |                     if let played = playedCard, matchCount == 2, drawnCard.month == played.month {
+378 |                         // Dadak!

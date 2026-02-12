@@ -1,0 +1,4 @@
+[23:43:59] Connecting to localhost:8080...
+[23:43:59] Error: Failed to connect ([Errno 1] Operation not permitted).
+[23:43:59] [CHECK][runtime_error_free] requested=FAIL stored=FAIL detail=Connection to app failed before round start.
+[23:43:59] Checklist report updated: rule_checklist_report.md
